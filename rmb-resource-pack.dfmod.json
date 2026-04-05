@@ -2716,7 +2716,9 @@
         "Assets/Game/Mods/rmb-resource-pack/Assets/Textures/Miscellaneous/20017_2-0.png",
         "Assets/Game/Mods/rmb-resource-pack/Assets/Textures/Miscellaneous/20017_4-0.png",
         "Assets/Game/Mods/rmb-resource-pack/Assets/Textures/Portraits/TFAC00I0.RCI_120052-0.PNG",
-        "Assets/Game/Mods/rmb-resource-pack/Assets/Textures/Portraits/TFAC00I0.RCI_120057-0.PNG"
+        "Assets/Game/Mods/rmb-resource-pack/Assets/Textures/Portraits/TFAC00I0.RCI_120057-0.PNG",
+        "Assets/Game/Mods/rmb-resource-pack/Assets/Materials/Smoke.mat",
+        "Assets/Game/Mods/rmb-resource-pack/Assets/Textures/Models/Smoke.png"
     ],
     "Dependencies": [
         {

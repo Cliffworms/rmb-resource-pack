@@ -1,7 +1,12 @@
 fileFormatVersion: 2
-guid: f3d6652be391f620183e32ddf255dd2c
+guid: 9e2f987142bc5db42a5e9b99657492a2
+timeCreated: 1775367297
+licenseType: Free
 PrefabImporter:
   externalObjects: {}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
+  addedObjectFileIDs:
+  isPrefabVariant: 0
+  unableToImportOnPreviousDomainReload: 0
+  userData:
+  assetBundleName: rmb resource pack.dfmod
+  assetBundleVariant:
